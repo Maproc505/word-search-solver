@@ -34,6 +34,18 @@ gcc wordsearch-1.c -o wordsearch
 ```bash
 ./wordsearch puzzle.txt
 ```
+## Usage
+
+Run the program using one of the included puzzle files:
+
+```bash
+./wordsearch puzzle1.txt
+./wordsearch puzzle2.txt
+./wordsearch puzzle3.txt
+```
+
+The included puzzles provide 5×5 and 6×6 grids for testing the search algorithm.
+
 
 The program reads a puzzle from a text file, prompts the user for a word, and displays whether the word was found along with its search path.
 
